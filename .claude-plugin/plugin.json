@@ -1,0 +1,10 @@
+{
+  "name": "llm-wiki-skill",
+  "description": "An LLM-maintained personal wiki framework. Persistent, attributed, contradiction-preserving knowledge bases for any topic.",
+  "version": "1.1.0",
+  "author": { "name": "Chris Hughes" },
+  "homepage": "https://github.com/chrisghughes-alt/llm-wiki-skill",
+  "repository": "https://github.com/chrisghughes-alt/llm-wiki-skill",
+  "license": "MIT",
+  "keywords": ["wiki", "knowledge-base", "obsidian", "rag-alternative", "second-brain", "skills"]
+}
