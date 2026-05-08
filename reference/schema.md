@@ -1,4 +1,4 @@
-# LLM Wiki — Schema
+# Wiki Schema
 
 This file defines how an LLM operates as a wiki maintainer. It encodes editorial principles, page conventions, and workflows. It is the canonical authority for the `/ingest`, `/query`, `/lint`, `/transcribe`, `/status`, and `/new-wiki` skills.
 
